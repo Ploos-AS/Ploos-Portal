@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { portfolioNavigation } from '#lib/server/portfolio-navigation';
+import { portfolioNavigation } from '$lib/server/portfolio-navigation';
 
 // No trusted session store or Core permission client is configured.
 // Keep the entire internal namespace closed until both are integrated.
