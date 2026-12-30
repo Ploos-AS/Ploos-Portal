@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { sections, loadPortfolio, type Section } from '#lib/server/portfolio-client';
+import { sections, loadPortfolio, type Section } from '$lib/server/portfolio-client';
 
 export const load = async ({ params, setHeaders }) => {
   setHeaders({ 'cache-control': 'no-store' });
